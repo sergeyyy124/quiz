@@ -1,0 +1,30 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#4b2a8a,#140c2e 65%) fixed;color:#fff8ec;font:400 clamp(16px,1.4vw,28px)/1.4 Onest,sans-serif;padding:2vmax}
+h1,h2,.big{font-family:Unbounded,sans-serif;line-height:1.2;overflow-wrap:anywhere}
+h1{font-size:clamp(28px,4vw,76px)} h2{font-size:clamp(22px,2.8vw,56px);margin:.6em 0}
+.center{text-align:center;max-width:60ch;margin:auto}
+.grid{display:grid;grid-template-columns:2.6fr 1fr;gap:2vw}
+.card{background:#ffffff12;border:1px solid #ffffff26;border-radius:20px;padding:1.2em}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:.8em}
+.opt{font:600 1.15em Onest,sans-serif;color:#fff;text-align:left;border:0;border-radius:14px;padding:1em;background:#3157c9;transition:.4s}
+.opt:nth-child(2){background:#a83279}.opt:nth-child(3){background:#9a5b00}.opt:nth-child(4){background:#08756c}
+button{cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #ffd54a}
+.opt:disabled{cursor:default}
+.opt.right{background:#16913f;box-shadow:0 0 35px #48ff8a;animation:pop .6s}
+.opt.wrong{background:#b3202e;animation:shake .5s}
+.opt.dim{opacity:.35}
+.btn,input{font:600 1.1em Onest,sans-serif;border-radius:12px;border:0;padding:.8em 1.4em;margin:.5em}
+.btn{background:#ffd54a;color:#241400}.btn:disabled{opacity:.4}
+.ghost{background:transparent;color:#fff8ec;border:1px solid #fff6}
+input{width:min(90%,400px)}
+#qr{display:inline-block;background:#fff;padding:16px;border-radius:16px;margin:1em}
+#qr img{width:min(60vw,34vh);height:auto}
+.code{font-size:2.5em;color:#ffd54a;letter-spacing:.15em}
+ol{list-style-position:inside}li{padding:.35em .5em;border-bottom:1px solid #ffffff1c}
+li b{float:right;color:#ffd54a}li.now{background:#ffd54a2b;border-radius:8px}
+.confetti{position:fixed;top:-20px;width:10px;height:18px;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+@keyframes pop{50%{transform:scale(1.05)}}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+@media(max-width:800px){.grid,.opts{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
